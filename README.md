@@ -1,0 +1,2 @@
+# Basic-ML-pipeline-walkthrough---Predicting-student-performance
+ This dataset contains information about students’ academic performance in Portugal and math, along with various personal, social, and school-related attributes. It's goal is to familiarize you with the steps involved in building a ML pipeline, from data collection and exploratory data analysis (EDA) to preprocessing, model training and evaluation.
